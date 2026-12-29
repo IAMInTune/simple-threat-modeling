@@ -140,7 +140,7 @@ Use the final checklist in the [worksheet](WORKSHEET.md) before anyone signs off
 A made-up home repair company wants customers to upload photos so it can price jobs without a visit. The team is one office manager, one estimator and an outside form vendor.
 
 ```mermaid
-flowchart LR
+flowchart TD
   subgraph A[Customer controls]
     C[Customer]
   end
