@@ -199,3 +199,5 @@ The structure comes from people who shaped the field. The plain-language wording
 | Kim Wuyts, Mina Deng and colleagues at KU Leuven | [LINDDUN](https://linddun.org/), for privacy threats | The privacy prompts |
 | OWASP | [Threat Modeling Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html) and [Top 10 for AI applications](https://genai.owasp.org/top-10-for-llm-applications-2026/) | Drawing, responses, final checks and AI prompts |
 | Bruce Schneier | [Attack trees](https://www.schneier.com/academic/archives/1999/12/attack_trees.html), 1999 | A next step for one serious threat: put the attacker's goal at the top and branch out the ways to reach it |
+
+Product and company names belong to their owners. This project isn't affiliated with or endorsed by them.
